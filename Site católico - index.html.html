@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>Site católico - index.html</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="site-católico-indexhtml">Site católico: index.html</h1>
+<p>Como usar: crie no GitHub um arquivo chamado <strong>index.html</strong>, cole todo o código abaixo e toque em Commit changes. A Vercel publica sozinha.</p>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Portal Católico&lt;/title&gt;
+&lt;style&gt;
+:root{--vinho:#5a1a24;--ouro:#b8913a;--papel:#f7f3ea;--tinta:#2a2020;--linha:#d9cfb8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,&#39;Times New Roman&#39;,serif;background:var(--papel);color:var(--tinta);line-height:1.7}
+body.noite{--papel:#17120f;--tinta:#eadfc8;--linha:#3a2f27;--vinho:#d8a7ad}
+header{background:var(--vinho);color:#f7f3ea;padding:18px 20px;border-bottom:4px solid var(--ouro)}
+body.noite header{background:#2a1a1d;color:#eadfc8}
+header h1{font-size:1.6rem;letter-spacing:.5px}
+header p{font-style:italic;opacity:.85;font-size:.95rem}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;background:#fff8;border-bottom:1px solid var(--linha);position:sticky;top:0;backdrop-filter:blur(6px)}
+body.noite nav{background:#17120fcc}
+nav button{font:inherit;background:none;border:1px solid transparent;padding:8px 14px;cursor:pointer;color:var(--tinta);border-radius:3px}
+nav button:hover,nav button.ativo{border-color:var(--ouro);color:var(--vinho)}
+nav button:focus-visible{outline:2px solid var(--ouro)}
+.noite-btn{margin-left:auto}
+main{max-width:780px;margin:0 auto;padding:28px 18px 60px}
+section{display:none}
+section.ativa{display:block}
+h2{font-size:1.7rem;color:var(--vinho);margin-bottom:6px}
+h3{font-size:1.2rem;margin:22px 0 6px;color:var(--vinho)}
+.sub{font-style:italic;opacity:.8;margin-bottom:18px}
+.caixa{border:1px solid var(--linha);border-left:4px solid var(--ouro);padding:16px 18px;margin:16px 0;background:#fff4}
+body.noite .caixa{background:#ffffff08}
+.lista a,.lista button.item{display:block;width:100%;text-align:left;font:inherit;background:none;border:0;border-bottom:1px solid var(--linha);padding:12px 2px;color:var(--tinta);cursor:pointer}
+.lista .item:hover{color:var(--vinho)}
+.cor{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #0004;vertical-align:middle;margin-right:6px}
+details{border-bottom:1px solid var(--linha);padding:10px 0}
+summary{cursor:pointer;font-weight:bold;color:var(--vinho)}
+details p{margin-top:8px;white-space:pre-line}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.galeria div{aspect-ratio:1;background:repeating-linear-gradient(45deg,#0000000a,#0000000a 8px,#00000014 8px,#00000014 16px);border:1px dashed var(--linha);display:flex;align-items:center;justify-content:center;font-size:.8rem;text-align:center;padding:8px}
+footer{text-align:center;padding:24px;font-size:.85rem;opacity:.7;border-top:1px solid var(--linha)}
+@media (prefers-reduced-motion:no-preference){section.ativa{animation:surge .25s ease}}
+@keyframes surge{from{opacity:0}to{opacity:1}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+  &lt;h1&gt;✠ Portal Católico&lt;/h1&gt;
+  &lt;p&gt;Ad maiorem Dei gloriam&lt;/p&gt;
+&lt;/header&gt;
+
+&lt;nav aria-label=&quot;Menu principal&quot;&gt;
+  &lt;button class=&quot;ativo&quot; data-aba=&quot;inicio&quot;&gt;Início&lt;/button&gt;
+  &lt;button data-aba=&quot;documentos&quot;&gt;Documentos&lt;/button&gt;
+  &lt;button data-aba=&quot;liturgia&quot;&gt;Liturgia&lt;/button&gt;
+  &lt;button data-aba=&quot;oracoes&quot;&gt;Orações&lt;/button&gt;
+  &lt;button data-aba=&quot;noticias&quot;&gt;Notícias&lt;/button&gt;
+  &lt;button data-aba=&quot;galeria&quot;&gt;Galeria&lt;/button&gt;
+  &lt;button class=&quot;noite-btn&quot; id=&quot;noite&quot;&gt;Modo noturno&lt;/button&gt;
+&lt;/nav&gt;
+
+&lt;main&gt;
+
+&lt;section id=&quot;inicio&quot; class=&quot;ativa&quot;&gt;
+  &lt;h2&gt;Bem-vindo&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Um espaço para rezar, estudar e acompanhar a vida da Igreja.&lt;/p&gt;
+  &lt;div class=&quot;caixa&quot;&gt;
+    &lt;strong&gt;Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam.&lt;/strong&gt;&lt;br&gt;
+    &lt;small&gt;Mateus 16,18&lt;/small&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Agenda da semana&lt;/h3&gt;
+  &lt;div class=&quot;lista&quot;&gt;
+    &lt;a&gt;Domingo: Santa Missa, 9h&lt;/a&gt;
+    &lt;a&gt;Quarta: Adoração ao Santíssimo, 19h&lt;/a&gt;
+    &lt;a&gt;Sábado: Confissões, 16h&lt;/a&gt;
+  &lt;/div&gt;
+  &lt;p class=&quot;sub&quot; style=&quot;margin-top:10px&quot;&gt;Troque esses horários pelos da sua comunidade.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;documentos&quot;&gt;
+  &lt;h2&gt;Documentos&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Textos fundamentais da fé católica.&lt;/p&gt;
+  &lt;div class=&quot;lista&quot;&gt;
+    &lt;a href=&quot;https://www.vatican.va/archive/cathechism_po/index_new/prima-pagina-cic_po.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Catecismo da Igreja Católica&lt;/a&gt;
+    &lt;a href=&quot;https://www.vatican.va/archive/cod-iuris-canonici/portuguese/codex-iuris-canonici_po.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Código de Direito Canônico&lt;/a&gt;
+    &lt;a href=&quot;https://www.vatican.va/archive/hist_councils/ii_vatican_council/index_po.htm&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Documentos do Concílio Vaticano II&lt;/a&gt;
+    &lt;a href=&quot;https://www.vatican.va/content/vatican/pt.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Site oficial do Vaticano&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;liturgia&quot;&gt;
+  &lt;h2&gt;Liturgia&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Tempos e cores do ano litúrgico.&lt;/p&gt;
+  &lt;div class=&quot;lista&quot;&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#6b3fa0&quot;&gt;&lt;/span&gt;Advento: roxo. Quatro semanas de preparação para o Natal.&lt;/a&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#fff&quot;&gt;&lt;/span&gt;Natal: branco. Celebra o nascimento de Cristo.&lt;/a&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#2e7d32&quot;&gt;&lt;/span&gt;Tempo Comum: verde. Vida cotidiana da Igreja.&lt;/a&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#6b3fa0&quot;&gt;&lt;/span&gt;Quaresma: roxo. Quarenta dias de penitência.&lt;/a&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#fff&quot;&gt;&lt;/span&gt;Páscoa: branco. Ressurreição do Senhor.&lt;/a&gt;
+    &lt;a&gt;&lt;span class=&quot;cor&quot; style=&quot;background:#c62828&quot;&gt;&lt;/span&gt;Pentecostes e mártires: vermelho.&lt;/a&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;caixa&quot;&gt;
+    &lt;a href=&quot;https://liturgia.cancaonova.com/pb/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Ver a liturgia diária completa (leituras e evangelho do dia)&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;oracoes&quot;&gt;
+  &lt;h2&gt;Orações&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Toque para abrir.&lt;/p&gt;
+  &lt;details&gt;&lt;summary&gt;Sinal da Cruz&lt;/summary&gt;&lt;p&gt;Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.&lt;/p&gt;&lt;/details&gt;
+  &lt;details&gt;&lt;summary&gt;Pai Nosso&lt;/summary&gt;&lt;p&gt;Pai nosso, que estais nos céus,
+santificado seja o vosso nome,
+venha a nós o vosso reino,
+seja feita a vossa vontade,
+assim na terra como no céu.
+O pão nosso de cada dia nos dai hoje,
+perdoai-nos as nossas ofensas,
+assim como nós perdoamos a quem nos tem ofendido,
+e não nos deixeis cair em tentação,
+mas livrai-nos do mal. Amém.&lt;/p&gt;&lt;/details&gt;
+  &lt;details&gt;&lt;summary&gt;Ave Maria&lt;/summary&gt;&lt;p&gt;Ave Maria, cheia de graça, o Senhor é convosco.
+Bendita sois vós entre as mulheres
+e bendito é o fruto do vosso ventre, Jesus.
+Santa Maria, Mãe de Deus,
+rogai por nós, pecadores,
+agora e na hora da nossa morte. Amém.&lt;/p&gt;&lt;/details&gt;
+  &lt;details&gt;&lt;summary&gt;Glória ao Pai&lt;/summary&gt;&lt;p&gt;Glória ao Pai, ao Filho e ao Espírito Santo.
+Como era no princípio, agora e sempre. Amém.&lt;/p&gt;&lt;/details&gt;
+  &lt;details&gt;&lt;summary&gt;Salve Rainha&lt;/summary&gt;&lt;p&gt;Salve, Rainha, Mãe de misericórdia,
+vida, doçura e esperança nossa, salve!
+A vós bradamos, os degredados filhos de Eva.
+A vós suspiramos, gemendo e chorando neste vale de lágrimas.
+Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei.
+E depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre.
+Ó clemente, ó piedosa, ó doce sempre Virgem Maria.&lt;/p&gt;&lt;/details&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;noticias&quot;&gt;
+  &lt;h2&gt;Notícias&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Avisos e novidades da comunidade.&lt;/p&gt;
+  &lt;div class=&quot;caixa&quot;&gt;&lt;strong&gt;Nenhuma notícia publicada ainda.&lt;/strong&gt;&lt;br&gt;Para postar, edite este arquivo e adicione um bloco como este.&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section id=&quot;galeria&quot;&gt;
+  &lt;h2&gt;Galeria&lt;/h2&gt;
+  &lt;p class=&quot;sub&quot;&gt;Suas fotos e imagens ficam aqui.&lt;/p&gt;
+  &lt;div class=&quot;galeria&quot;&gt;
+    &lt;div&gt;Foto 1&lt;/div&gt;&lt;div&gt;Foto 2&lt;/div&gt;&lt;div&gt;Foto 3&lt;/div&gt;
+    &lt;div&gt;Foto 4&lt;/div&gt;&lt;div&gt;Foto 5&lt;/div&gt;&lt;div&gt;Foto 6&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;/main&gt;
+
+&lt;footer&gt;✠ Portal Católico ✠&lt;/footer&gt;
+
+&lt;script&gt;
+const botoes=document.querySelectorAll(&#39;nav button[data-aba]&#39;);
+const secoes=document.querySelectorAll(&#39;section&#39;);
+botoes.forEach(b=&gt;b.addEventListener(&#39;click&#39;,()=&gt;{
+  botoes.forEach(x=&gt;x.classList.remove(&#39;ativo&#39;));
+  secoes.forEach(s=&gt;s.classList.remove(&#39;ativa&#39;));
+  b.classList.add(&#39;ativo&#39;);
+  document.getElementById(b.dataset.aba).classList.add(&#39;ativa&#39;);
+  window.scrollTo(0,0);
+}));
+document.getElementById(&#39;noite&#39;).addEventListener(&#39;click&#39;,()=&gt;document.body.classList.toggle(&#39;noite&#39;));
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</body>
+</html>
