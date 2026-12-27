@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Católico</title>
+<style>
+:root{--vinho:#5a1a24;--ouro:#b8913a;--papel:#f7f3ea;--tinta:#2a2020;--linha:#d9cfb8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--papel);color:var(--tinta);line-height:1.7}
+body.noite{--papel:#17120f;--tinta:#eadfc8;--linha:#3a2f27;--vinho:#d8a7ad}
+header{background:var(--vinho);color:#f7f3ea;padding:18px 20px;border-bottom:4px solid var(--ouro)}
+body.noite header{background:#2a1a1d;color:#eadfc8}
+header h1{font-size:1.6rem;letter-spacing:.5px}
+header p{font-style:italic;opacity:.85;font-size:.95rem}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;background:#fff8;border-bottom:1px solid var(--linha);position:sticky;top:0;backdrop-filter:blur(6px)}
+body.noite nav{background:#17120fcc}
+nav button{font:inherit;background:none;border:1px solid transparent;padding:8px 14px;cursor:pointer;color:var(--tinta);border-radius:3px}
+nav button:hover,nav button.ativo{border-color:var(--ouro);color:var(--vinho)}
+nav button:focus-visible{outline:2px solid var(--ouro)}
+.noite-btn{margin-left:auto}
+main{max-width:780px;margin:0 auto;padding:28px 18px 60px}
+section{display:none}
+section.ativa{display:block}
+h2{font-size:1.7rem;color:var(--vinho);margin-bottom:6px}
+h3{font-size:1.2rem;margin:22px 0 6px;color:var(--vinho)}
+.sub{font-style:italic;opacity:.8;margin-bottom:18px}
+.caixa{border:1px solid var(--linha);border-left:4px solid var(--ouro);padding:16px 18px;margin:16px 0;background:#fff4}
+body.noite .caixa{background:#ffffff08}
+.lista a,.lista button.item{display:block;width:100%;text-align:left;font:inherit;background:none;border:0;border-bottom:1px solid var(--linha);padding:12px 2px;color:var(--tinta);cursor:pointer}
+.lista .item:hover{color:var(--vinho)}
+.cor{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #0004;vertical-align:middle;margin-right:6px}
+details{border-bottom:1px solid var(--linha);padding:10px 0}
+summary{cursor:pointer;font-weight:bold;color:var(--vinho)}
+details p{margin-top:8px;white-space:pre-line}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.galeria div{aspect-ratio:1;background:repeating-linear-gradient(45deg,#0000000a,#0000000a 8px,#00000014 8px,#00000014 16px);border:1px dashed var(--linha);display:flex;align-items:center;justify-content:center;font-size:.8rem;text-align:center;padding:8px}
+footer{text-align:center;padding:24px;font-size:.85rem;opacity:.7;border-top:1px solid var(--linha)}
+@media (prefers-reduced-motion:no-preference){section.ativa{animation:surge .25s ease}}
+@keyframes surge{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>✠ Portal Católico</h1>
+  <p>Ad maiorem Dei gloriam</p>
+</header>
+
+<nav aria-label="Menu principal">
+  <button class="ativo" data-aba="inicio">Início</button>
+  <button data-aba="documentos">Documentos</button>
+  <button data-aba="liturgia">Liturgia</button>
+  <button data-aba="oracoes">Orações</button>
+  <button data-aba="noticias">Notícias</button>
+  <button data-aba="galeria">Galeria</button>
+  <button class="noite-btn" id="noite">Modo noturno</button>
+</nav>
+
+<main>
+
+<section id="inicio" class="ativa">
+  <h2>Bem-vindo</h2>
+  <p class="sub">Um espaço para rezar, estudar e acompanhar a vida da Igreja.</p>
+  <div class="caixa">
+    <strong>Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam.</strong><br>
+    <small>Mateus 16,18</small>
+  </div>
+  <h3>Agenda da semana</h3>
+  <div class="lista">
+    <a>Domingo: Santa Missa, 9h</a>
+    <a>Quarta: Adoração ao Santíssimo, 19h</a>
+    <a>Sábado: Confissões, 16h</a>
+  </div>
+  <p class="sub" style="margin-top:10px">Troque esses horários pelos da sua comunidade.</p>
+</section>
+
+<section id="documentos">
+  <h2>Documentos</h2>
+  <p class="sub">Textos fundamentais da fé católica.</p>
+  <div class="lista">
+    <a href="https://www.vatican.va/archive/cathechism_po/index_new/prima-pagina-cic_po.html" target="_blank" rel="noopener">Catecismo da Igreja Católica</a>
+    <a href="https://www.vatican.va/archive/cod-iuris-canonici/portuguese/codex-iuris-canonici_po.html" target="_blank" rel="noopener">Código de Direito Canônico</a>
+    <a href="https://www.vatican.va/archive/hist_councils/ii_vatican_council/index_po.htm" target="_blank" rel="noopener">Documentos do Concílio Vaticano II</a>
+    <a href="https://www.vatican.va/content/vatican/pt.html" target="_blank" rel="noopener">Site oficial do Vaticano</a>
+  </div>
+</section>
+
+<section id="liturgia">
+  <h2>Liturgia</h2>
+  <p class="sub">Tempos e cores do ano litúrgico.</p>
+  <div class="lista">
+    <a><span class="cor" style="background:#6b3fa0"></span>Advento: roxo. Quatro semanas de preparação para o Natal.</a>
+    <a><span class="cor" style="background:#fff"></span>Natal: branco. Celebra o nascimento de Cristo.</a>
+    <a><span class="cor" style="background:#2e7d32"></span>Tempo Comum: verde. Vida cotidiana da Igreja.</a>
+    <a><span class="cor" style="background:#6b3fa0"></span>Quaresma: roxo. Quarenta dias de penitência.</a>
+    <a><span class="cor" style="background:#fff"></span>Páscoa: branco. Ressurreição do Senhor.</a>
+    <a><span class="cor" style="background:#c62828"></span>Pentecostes e mártires: vermelho.</a>
+  </div>
+  <div class="caixa">
+    <a href="https://liturgia.cancaonova.com/pb/" target="_blank" rel="noopener">Ver a liturgia diária completa (leituras e evangelho do dia)</a>
+  </div>
+</section>
+
+<section id="oracoes">
+  <h2>Orações</h2>
+  <p class="sub">Toque para abrir.</p>
+  <details><summary>Sinal da Cruz</summary><p>Pelo sinal da Santa Cruz, livrai-nos, Deus, nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.</p></details>
+  <details><summary>Pai Nosso</summary><p>Pai nosso, que estais nos céus,
+santificado seja o vosso nome,
+venha a nós o vosso reino,
+seja feita a vossa vontade,
+assim na terra como no céu.
+O pão nosso de cada dia nos dai hoje,
+perdoai-nos as nossas ofensas,
+assim como nós perdoamos a quem nos tem ofendido,
+e não nos deixeis cair em tentação,
+mas livrai-nos do mal. Amém.</p></details>
+  <details><summary>Ave Maria</summary><p>Ave Maria, cheia de graça, o Senhor é convosco.
+Bendita sois vós entre as mulheres
+e bendito é o fruto do vosso ventre, Jesus.
+Santa Maria, Mãe de Deus,
+rogai por nós, pecadores,
+agora e na hora da nossa morte. Amém.</p></details>
+  <details><summary>Glória ao Pai</summary><p>Glória ao Pai, ao Filho e ao Espírito Santo.
+Como era no princípio, agora e sempre. Amém.</p></details>
+  <details><summary>Salve Rainha</summary><p>Salve, Rainha, Mãe de misericórdia,
+vida, doçura e esperança nossa, salve!
+A vós bradamos, os degredados filhos de Eva.
+A vós suspiramos, gemendo e chorando neste vale de lágrimas.
+Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei.
+E depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre.
+Ó clemente, ó piedosa, ó doce sempre Virgem Maria.</p></details>
+</section>
+
+<section id="noticias">
+  <h2>Notícias</h2>
+  <p class="sub">Avisos e novidades da comunidade.</p>
+  <div class="caixa"><strong>Nenhuma notícia publicada ainda.</strong><br>Para postar, edite este arquivo e adicione um bloco como este.</div>
+</section>
+
+<section id="galeria">
+  <h2>Galeria</h2>
+  <p class="sub">Suas fotos e imagens ficam aqui.</p>
+  <div class="galeria">
+    <div>Foto 1</div><div>Foto 2</div><div>Foto 3</div>
+    <div>Foto 4</div><div>Foto 5</div><div>Foto 6</div>
+  </div>
+</section>
+
+</main>
+
+<footer>✠ Portal Católico ✠</footer>
+
+<script>
+const botoes=document.querySelectorAll('nav button[data-aba]');
+const secoes=document.querySelectorAll('section');
+botoes.forEach(b=>b.addEventListener('click',()=>{
+  botoes.forEach(x=>x.classList.remove('ativo'));
+  secoes.forEach(s=>s.classList.remove('ativa'));
+  b.classList.add('ativo');
+  document.getElementById(b.dataset.aba).classList.add('ativa');
+  window.scrollTo(0,0);
+}));
+document.getElementById('noite').addEventListener('click',()=>document.body.classList.toggle('noite'));
+</script>
+</body>
+</html>
